@@ -48,7 +48,7 @@ ARKit is a new framework that allows you to easily create unparalleled augmented
 * [ARKit Navigation Demo](https://github.com/chriswebb09/ARKitNavigationDemo) ⭐ 331 | 🐛 4 | 🌐 Swift | 📅 2022-06-22
 * [Baraba](https://github.com/nsoojin/baraba) ⭐ 323 | 🐛 0 | 🌐 Swift | 📅 2020-03-21 - Make your UIScrollView scroll automatically when user is looking 👀 by tracking face using ARKit
 * [ARGitHubCommits](https://github.com/songkuixi/ARGitHubCommits) ⭐ 290 | 🐛 0 | 🌐 Swift | 📅 2017-11-16 - Show your GitHub commit records in 3D with ARKit and SceneKit
-* [ARBottleJump](https://github.com/songkuixi/ARBottleJump) ⭐ 281 | 🐛 0 | 🌐 Swift | 📅 2018-11-13 - An ARKit version of WeChat Bottle Jump game.
+* [ARBottleJump](https://github.com/songkuixi/ARBottleJump) ⭐ 280 | 🐛 0 | 🌐 Swift | 📅 2018-11-13 - An ARKit version of WeChat Bottle Jump game.
 * [ARKit2.0-Prototype](https://github.com/simformsolutions/ARKit2.0-Prototype) ⭐ 278 | 🐛 5 | 🌐 Swift | 📅 2025-03-05 - Bluetoothed ARKit 2.0 with ARWorldMap
 * [SceneKitVideoRecorder](https://github.com/svtek/SceneKitVideoRecorder) ⭐ 262 | 🐛 20 | 🌐 Swift | 📅 2020-11-26 - Video and Audio recorder for ARKit projects.
 * [arkit-smb-homage](https://github.com/bjarnel/arkit-smb-homage) ⚠️ Archived - This project is a homage to Super Mario Bros.
@@ -197,4 +197,4 @@ Your contributions are always welcome! To add, remove, or change things on the l
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
