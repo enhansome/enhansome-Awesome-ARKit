@@ -34,7 +34,7 @@ ARKit is a new framework that allows you to easily create unparalleled augmented
 * [ARCharts](https://github.com/Boris-Em/ARCharts) ⭐ 694 | 🐛 8 | 🌐 Swift | 📅 2021-07-09 - 3D charts in AR
 * [SmileToUnlock](https://github.com/rsrbk/SmileToUnlock) ⭐ 627 | 🐛 0 | 🌐 Swift | 📅 2020-08-28 – This library uses ARKit Face Tracking in order to catch a user's smile.
 * [ARSolarPlay](https://github.com/miliPolo/ARSolarPlay) ⭐ 610 | 🐛 0 | 🌐 Objective-C | 📅 2018-03-25 - Solar system in AR
-* [ARKit-Emperor](https://github.com/kboy-silvergym/ARKit-Emperor) ⭐ 535 | 🐛 1 | 🌐 Swift | 📅 2019-07-22 - Power! Unlimited power for ARKit 2.0! (Samples)
+* [ARKit-Emperor](https://github.com/kboy-silvergym/ARKit-Emperor) ⭐ 534 | 🐛 1 | 🌐 Swift | 📅 2019-07-22 - Power! Unlimited power for ARKit 2.0! (Samples)
 * [Findme](https://github.com/mmoaay/Findme) ⭐ 485 | 🐛 1 | 🌐 Swift | 📅 2017-12-12 – Using ARKit to find me.
 * [Apple ARKit example app](https://github.com/markdaws/arkit-by-example) ⚠️ Archived - Apple ARKit example app
 * [3DSnakeAR](https://github.com/PGSSoft/3DSnakeAR) ⭐ 475 | 🐛 4 | 🌐 Swift | 📅 2018-10-22 - Snake 3D game 🐍
@@ -197,4 +197,4 @@ Your contributions are always welcome! To add, remove, or change things on the l
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
