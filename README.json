@@ -116,7 +116,7 @@
             "open_issues": 7,
             "owner": "hanleyweng",
             "repo": "CoreML-in-ARKit",
-            "stars": 1693,
+            "stars": 1694,
             "topics": [
               "arkit",
               "augmented-reality",
@@ -144,7 +144,7 @@
             "open_issues": 56,
             "owner": "AFathi",
             "repo": "ARVideoKit",
-            "stars": 1647,
+            "stars": 1646,
             "topics": [
               "arkit",
               "ios"
@@ -2312,7 +2312,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T20:53:52.034Z",
+    "last_updated": "2026-12-03T02:01:33.145Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome ARKit projects and resources. Feel free to contribute!",
@@ -2324,7 +2324,7 @@
       "open_issues": 8,
       "owner": "olucurious",
       "repo": "Awesome-ARKit",
-      "stars": 7993,
+      "stars": 7992,
       "topics": [
         "arkit",
         "augmented-reality",
